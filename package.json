@@ -17,6 +17,7 @@
     "ci": "npm run lint && npm run test && npm run build",
     "run:command-matrix": "go test ./cmd -run CommandMatrix -update-matrix -count=1",
     "run:dry-run-matrix": "bash scripts/generate-dry-run-matrix.sh",
-    "run:wizard-commands": "bash scripts/generate-wizard-commands.sh"
+    "run:wizard-commands": "bash scripts/generate-wizard-commands.sh",
+    "run:setup": "./scripts/run.sh"
   }
 }
