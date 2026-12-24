@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	autopcmd "github.com/bizshuk/autop/cmd"
-	_ "github.com/bizshuk/gosdk/log"
+	_ "github.com/bizshuk/gosdk/v2/log"
 )
 
 func main() {

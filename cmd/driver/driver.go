@@ -7,7 +7,7 @@ import (
 	"os"
 	"strings"
 
-	gosdkconfig "github.com/bizshuk/gosdk/config"
+	gosdkconfig "github.com/bizshuk/gosdk/v2/config"
 )
 
 // ClientConfig describes one selectable local LLM CLI profile.

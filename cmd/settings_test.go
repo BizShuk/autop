@@ -9,8 +9,8 @@ import (
 	"testing"
 
 	"github.com/bizshuk/autop/config/example"
-	gosdkconfigcmd "github.com/bizshuk/gosdk/cmd/config"
-	gosdkconfig "github.com/bizshuk/gosdk/config"
+	gosdkconfigcmd "github.com/bizshuk/gosdk/v2/cmd/config"
+	gosdkconfig "github.com/bizshuk/gosdk/v2/config"
 	"github.com/spf13/viper"
 )
 

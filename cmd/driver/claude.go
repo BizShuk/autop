@@ -1,6 +1,6 @@
 package driver
 
-import gosdkconfig "github.com/bizshuk/gosdk/config"
+import gosdkconfig "github.com/bizshuk/gosdk/v2/config"
 
 func prepareClaudeProcess(client ClientConfig, prompt string, workDir string) Process {
 	args := make([]string, 0, 14)

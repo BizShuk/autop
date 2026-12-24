@@ -8,7 +8,7 @@ import (
 
 	autopdriver "github.com/bizshuk/autop/cmd/driver"
 	"github.com/bizshuk/autop/config/example"
-	gosdkconfig "github.com/bizshuk/gosdk/config"
+	gosdkconfig "github.com/bizshuk/gosdk/v2/config"
 	"github.com/spf13/viper"
 )
 

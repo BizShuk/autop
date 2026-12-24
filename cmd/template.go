@@ -7,7 +7,7 @@ import (
 	"strings"
 	"text/template"
 
-	gosdkconfig "github.com/bizshuk/gosdk/config"
+	gosdkconfig "github.com/bizshuk/gosdk/v2/config"
 )
 
 type promptTemplateData struct {
