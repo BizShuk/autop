@@ -317,7 +317,7 @@ func TestExampleSettingsIsRegisteredAsSDKDefault(t *testing.T) {
 	gosdkconfig.SetAppName(appName)
 	t.Cleanup(func() { gosdkconfig.SetAppName(previousAppName) })
 
-	report, err := gosdkconfigcmd.Default(
+	reports, err := gosdkconfigcmd.Default(
 		"settings.json",
 		gosdkconfigcmd.DefaultModeMerge,
 		false,
@@ -326,6 +326,10 @@ func TestExampleSettingsIsRegisteredAsSDKDefault(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Default() error = %v", err)
 	}
+	if len(reports) != 1 {
+		t.Fatalf("Default() reports = %d, want 1", len(reports))
+	}
+	report := reports[0]
 	if !report.Registered || !report.Written {
 		t.Fatalf("Default() report = %#v, want registered and written", report)
 	}
